@@ -398,6 +398,43 @@
   {
     "author": [
       {
+        "family": "Braga",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Bigras",
+        "given": "Charlotte"
+      },
+      {
+        "family": "Duda",
+        "given": "Victoria"
+      },
+      {
+        "family": "Hébert",
+        "given": "Sylvie"
+      },
+      {
+        "family": "Bouserhal",
+        "given": "Rachel"
+      }
+    ],
+    "container-title": "Hearing Research",
+    "id": "braga2026distinct",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "109876",
+    "publisher": "Elsevier",
+    "title": "Distinct facial encoding of the intensity and affective valence of sound",
+    "type": "article-journal"
+  },
+  {
+    "author": [
+      {
         "family": "Niemczak",
         "given": "Christopher"
       },
